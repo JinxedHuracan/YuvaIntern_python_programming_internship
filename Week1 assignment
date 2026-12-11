@@ -1,0 +1,49 @@
+'''
+Write a program that asks for two numbers and an operator (+, -, *, /)
+and prints the answer, showing an error message when dividing by zero.
+'''
+
+a=(int(input("Enter First number: ")))
+op = input("Enter operator (+, -, *, /): ").strip()
+c=(int(input("Enter Second number: ")))
+
+if op == "+":
+  print("Result", a + c)
+elif op == "-":
+  print("Result", a - c)
+elif op == "*":
+  print("Result", a * c)
+elif op == "/":
+  if c== 0:
+    print("error cant divide by zero")
+  print("Result", a / c)
+
+else:
+  print("sucess")
+
+-----------------------------------------------------------------------------------------------------------------------------------
+'''
+Write a program that takes a student's marks in 5 subjects and
+prints the total, percentage and grade (A, B, C, D or Fail).
+A 90-100
+B 80-89
+C 70-79
+D 60-69
+Fail 0-59
+
+'''
+i = ["Maths", "Science", "English", "Hindi", "Social Science"]
+
+for i in i:
+    marks = int(input(f"Enter marks for {i} subject : "))
+    
+    if marks >= 90:
+        print("Grade A")
+    elif marks >= 80:
+        print("Grade B")
+    elif marks >= 70:
+        print("Grade C")
+    elif marks >= 60:
+        print("Grade D")
+    else:
+        print("Grade Fail")
